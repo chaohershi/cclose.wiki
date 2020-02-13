@@ -10,7 +10,7 @@
 ***
 
 如果你想要表达感谢或者提出建议：
-* 可以我的回答下评论：[Windows 下如何让一个窗口置顶？ - 知乎](https://www.zhihu.com/question/23537624/answer/575758528)
+- 可以我的回答下评论：[Windows 下如何让一个窗口置顶？ - 知乎](https://www.zhihu.com/question/23537624/answer/575758528)
 - 或者在打赏时留言。
 
 <table>
@@ -29,4 +29,4 @@
 </table>
 
 如果你在使用 CClose 时遇到了问题：
-- 请提交问题至[问题反馈](https://github.com/chaohershi/cclose/issues)中，感谢你的反
+- 请提交问题至[问题反馈](https://github.com/chaohershi/cclose/issues)中，感谢你的反馈。
