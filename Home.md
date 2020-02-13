@@ -1,1 +1,1 @@
-## Donation List
+[Donation List](https://github.com/chaohershi/cclose/wiki/Donation-List)
