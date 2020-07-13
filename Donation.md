@@ -19,8 +19,8 @@
 ## 留言与反馈
 
 如果你想要表达感谢或者提出建议：
-- 可以在我的回答下评论：[Windows 下如何让一个窗口置顶？ - 知乎](https://www.zhihu.com/question/23537624/answer/575758528)，也可以私信我。
-- 或者在捐赠时留言。
+- 可以在我的回答下评论：[Windows 下如何让一个窗口置顶？ - 知乎](https://www.zhihu.com/question/23537624/answer/575758528)，或者私信联系。
+- 👍 或者在捐赠时留言。
 
 <table>
   <tbody>
@@ -37,5 +37,5 @@
   </tbody>
 </table>
 
-如果你在使用 CClose 时遇到了 bug：
-- 请提交问题至[问题反馈](https://github.com/chaohershi/cclose/issues)中，感谢你的反馈。
+如果你在使用 CClose 时遇到了问题：
+- 欢迎提交问题至[问题反馈](https://github.com/chaohershi/cclose/issues)中，感谢你的反馈。
