@@ -1,1 +1,0 @@
-[Donation](https://github.com/chaohershi/cclose/wiki/Donation)
