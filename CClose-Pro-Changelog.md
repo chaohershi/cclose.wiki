@@ -1,3 +1,7 @@
+## CClose Pro 2.3.0.0  
+> 2020-12-29
+- `Added` [Pro] Disable a window from minimizing when it is always-on-top.
+
 ## CClose Pro 2.2.0.0  
 > 2020-10-30
 - `Added` [Pro] Add window parts detection.
