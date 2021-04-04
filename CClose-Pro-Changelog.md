@@ -1,30 +1,38 @@
-## CClose Pro 2.3.0.0  
+## CClose Pro 2.3.2.0
+> 2021-04-04
+- `Fixed` [Pro] Fixed a "cannot find the file" error, again.
+
+## CClose Pro 2.3.1.0
+> 2021-01-04
+- `Fixed` [Pro] Fixed a "cannot find the file" error.
+
+## CClose Pro 2.3.0.0
 > 2020-12-29
 - `Added` [Pro] Disable a window from minimizing when it is always-on-top.
 
-## CClose Pro 2.2.0.0  
+## CClose Pro 2.2.0.0
 > 2020-10-30
 - `Added` [Pro] Add window parts detection.
 - `New` [Pro] Automatically display previous active window info in advanced settings GUI.
 - `Removed` [Pro] Caret removed from edit controls in advanced settings GUI.
 
-## CClose Pro 2.1.1.0  
+## CClose Pro 2.1.1.0
 > 2020-10-19
 - `Fixed` [Pro] Fixed couldn't exit advanced settings in certain cases.
 
-## CClose Pro 2.1.0.0  
+## CClose Pro 2.1.0.0
 > 2020-10-18
-- `Added` [Pro] Hold Ctrl key and use scroll wheel on title bar to change window opacity.
+- `Added` [Pro] Hold the Ctrl key and use the scroll wheel on the title bar to change window opacity.
 
-## CClose Pro 2.0.2.0  
+## CClose Pro 2.0.2.0
 > 2020-10-09
 - `Fixed` [Pro] Fixed warning message showing up in an unlikely scenario.
 
-## CClose Pro 2.0.1.0  
+## CClose Pro 2.0.1.0
 > 2020-10-05
 - `Fixed` [Pro] Fixed advanced settings couldn't be saved in certain cases.
 
-## CClose Pro 2.0.0.0  
+## CClose Pro 2.0.0.0
 >2020-09-23
 - `Added` [Pro] Support windows without a proper title bar.
 - `Added` [Pro] Blacklist for Esc key feature.
