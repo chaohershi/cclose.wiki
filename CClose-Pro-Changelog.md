@@ -1,6 +1,10 @@
+## CClose Pro 2.3.3.0
+> 2022-10-08
+- `Fixed` [Pro] Fixed transparency tooltip may show the wrong percentage.
+
 ## CClose Pro 2.3.2.0
 > 2021-04-04
-- `Fixed` [Pro] Fixed a "cannot find the file" error, again.
+- `Fixed` [Pro] Fixed a "cannot find the file" error, for real.
 
 ## CClose Pro 2.3.1.0
 > 2021-01-04
