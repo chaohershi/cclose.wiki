@@ -12,13 +12,13 @@
 
 ## CClose Pro 2.3.0.0
 > 2020-12-29
-- `Added` [Pro] Disable a window from minimizing when it is always-on-top.
+- `Added` [Pro] Disable a window from minimizing when it is always on top.
 
 ## CClose Pro 2.2.0.0
 > 2020-10-30
 - `Added` [Pro] Add window parts detection.
 - `New` [Pro] Automatically display previous active window info in advanced settings GUI.
-- `Removed` [Pro] Caret removed from edit controls in advanced settings GUI.
+- `Improved` [Pro] Caret removed from edit controls in advanced settings GUI.
 
 ## CClose Pro 2.1.1.0
 > 2020-10-19
@@ -30,7 +30,7 @@
 
 ## CClose Pro 2.0.2.0
 > 2020-10-09
-- `Fixed` [Pro] Fixed warning message showing up in an unlikely scenario.
+- `Fixed` [Pro] Fixed a warning message would appear in an unlikely scenario.
 
 ## CClose Pro 2.0.1.0
 > 2020-10-05
