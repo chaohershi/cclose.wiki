@@ -1,3 +1,8 @@
+## CClose Pro 2.4.0.0
+> 2024-09-17
+- `Improved` [Pro] Improved support for Windows 11.
+- `Added` [Pro] Added adaptation for the Windows 11 File Explorer title bar.
+
 ## CClose Pro 2.3.3.0
 > 2022-10-08
 - `Fixed` [Pro] Fixed transparency tooltip may show the wrong percentage.
