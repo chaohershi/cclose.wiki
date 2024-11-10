@@ -1,6 +1,18 @@
+<a href="https://apps.microsoft.com/detail/9nzs8jpfz8hg?mode=direct">
+	<img src="https://get.microsoft.com/images/zh-cn%20dark.svg" width="200"/>
+</a>
+
+## CClose Pro 2.5.1.0
+> 2024-10-07
+- `改进` [Pro] 更新了应用执行别名。
+
+## CClose Pro 2.5.0.0
+> 2024-09-28
+- `新增` [Pro] 针对 Windows 11 主题进行了新的彩色图标设计。
+
 ## CClose Pro 2.4.0.0
 > 2024-09-17
-- `新增` [Pro] 对 Windows 11 文件资源管理器标题栏进行了单独适配.
+- `新增` [Pro] 对 Windows 11 文件资源管理器标题栏进行了单独适配。
 - `改进` [Pro] 改善了对 Windows 11 的支持。
 
 ## CClose Pro 2.3.3.0
