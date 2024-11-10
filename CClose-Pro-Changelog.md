@@ -1,5 +1,17 @@
+<a href="https://apps.microsoft.com/detail/9nzs8jpfz8hg?mode=direct">
+	<img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200"/>
+</a>
+
+## CClose Pro 2.5.1.0
+> 2024-10-07
+- `Improved` [Pro] Updated app execution alias.
+
+## CClose Pro 2.5.0.0
+> 2024-09-28
+- `New` [Pro] New colorful icon design to better suit the Windows 11 theme.
+
 ## CClose Pro 2.4.0.0
-> 2024-09-17
+> 2024-09-16
 - `Added` [Pro] Added adaptation for the Windows 11 File Explorer title bar.
 - `Improved` [Pro] Improved support for Windows 11.
 
