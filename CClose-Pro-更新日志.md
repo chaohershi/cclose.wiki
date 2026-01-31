@@ -2,6 +2,10 @@
 	<img src="https://get.microsoft.com/images/zh-cn%20dark.svg" width="200"/>
 </a>
 
+## CClose Pro 2.6.0.0
+> 2026-01-31
+- `新增` [Pro] 新增了按下 Ctrl + Esc 最小化活动窗口的功能。
+
 ## CClose Pro 2.5.1.0
 > 2024-10-07
 - `改进` [Pro] 更新了应用执行别名。
