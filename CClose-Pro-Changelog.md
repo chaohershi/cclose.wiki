@@ -33,13 +33,13 @@
 
 ## CClose Pro 2.3.0.0
 > 2020-12-29
-- `Added` [Pro] Press Ctrl and hold left click on the title bar to prevent a window from minimizing and set it always-on-top.
+- `Added` [Pro] Hold Ctrl when toggling a window always-on-top to make it stay visible when using "Show Desktop" (Win+D).
 
 ## CClose Pro 2.2.0.0
 > 2020-10-30
 - `Added` [Pro] Added window parts detection.
-- `New` [Pro] Automatically display previous active window info in advanced settings GUI.
-- `Improved` [Pro] Removed the caret from edit controls in advanced settings GUI.
+- `New` [Pro] Automatically display previous active window info in the advanced settings GUI.
+- `Improved` [Pro] Removed the caret from edit controls in the advanced settings GUI.
 
 ## CClose Pro 2.1.1.0
 > 2020-10-19
@@ -47,7 +47,7 @@
 
 ## CClose Pro 2.1.0.0
 > 2020-10-18
-- `Added` [Pro] Hold the Ctrl key and use the scroll wheel on the title bar to change window opacity.
+- `Added` [Pro] Hold Ctrl and use the scroll wheel on a title bar to change the transparency of a window.
 
 ## CClose Pro 2.0.2.0
 > 2020-10-09
@@ -60,4 +60,4 @@
 ## CClose Pro 2.0.0.0
 >2020-09-23
 - `Added` [Pro] Support windows without a proper title bar.
-- `Added` [Pro] Blacklist for Esc key feature.
+- `Added` [Pro] Blocklist for double Esc to close window feature.
