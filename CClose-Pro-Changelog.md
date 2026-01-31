@@ -2,6 +2,10 @@
 	<img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200"/>
 </a>
 
+## CClose Pro 2.6.0.0
+> 2026-01-31
+- `Added` [Pro] Press Ctrl + Esc to minimize the active window.
+
 ## CClose Pro 2.5.1.0
 > 2024-10-07
 - `Improved` [Pro] Updated app execution alias.
@@ -47,7 +51,7 @@
 
 ## CClose Pro 2.0.2.0
 > 2020-10-09
-- `Fixed` [Pro] Fixed a warning message would appear in an unlikely scenario.
+- `Fixed` [Pro] Fixed a warning message that could appear in an unlikely scenario.
 
 ## CClose Pro 2.0.1.0
 > 2020-10-05
