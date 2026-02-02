@@ -2,6 +2,14 @@
 	<img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200"/>
 </a>
 
+## CClose Pro 2.6.2.0
+> 2026-02-01
+- `Added` [Pro] Press Ctrl + Shift + Esc to restore the previously minimized window.
+
+## CClose Pro 2.6.1.0
+> 2026-01-31
+- `Improved` [Pro] Updated help text.
+
 ## CClose Pro 2.6.0.0
 > 2026-01-31
 - `Added` [Pro] Press Ctrl + Esc to minimize the active window.
