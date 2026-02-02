@@ -2,9 +2,17 @@
 	<img src="https://get.microsoft.com/images/zh-cn%20dark.svg" width="200"/>
 </a>
 
+## CClose Pro 2.6.2.0
+> 2026-02-01
+- `新增` [Pro] 新增了按 Ctrl + Shift + Esc 恢复之前最小化的窗口的功能。
+
+## CClose Pro 2.6.1.0
+> 2026-01-31
+- `改进` [Pro] 更新了帮助说明。
+
 ## CClose Pro 2.6.0.0
 > 2026-01-31
-- `新增` [Pro] 新增了按下 Ctrl + Esc 最小化活动窗口的功能。
+- `新增` [Pro] 新增了按 Ctrl + Esc 最小化活动窗口的功能。
 
 ## CClose Pro 2.5.1.0
 > 2024-10-07
